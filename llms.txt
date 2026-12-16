@@ -1,13 +1,13 @@
 # OFFCLOCK (오프클락)
 
-> OFFCLOCK은 한국 직장인·소상공인·1인 사업자를 위한 1인 프로젝트입니다. 세 갈래로 운영합니다. ① 무료 웹 계산기·진단 도구 12종(offclock-tools), ② 소상공인 SNS·블로그 운영 대행 스튜디오(offclock-studio), ③ 계산 근거와 실무 절차를 정리한 블로그(Blogger)와 실무용 스프레드시트·프롬프트 상품(Gumroad). 회원가입·로그인 없이 모든 무료 도구를 쓸 수 있고, 계산 입력값은 서버로 전송하지 않습니다. 결과는 참고용 추정치이며 법률·세무·노무·투자 자문이 아닙니다.
+> OFFCLOCK은 한국 직장인·소상공인·1인 사업자를 위한 1인 프로젝트입니다. 세 갈래로 운영합니다. ① 무료 웹 계산기·진단 도구 12종(offclock-tools), ② 소상공인 SNS·블로그 운영 대행 스튜디오(offclock-studio), ③ 계산 근거와 실무 절차를 정리한 블로그(Blogger). 회원가입·로그인 없이 모든 무료 도구를 쓸 수 있고, 계산 입력값은 서버로 전송하지 않습니다. 결과는 참고용 추정치이며 법률·세무·노무·투자 자문이 아닙니다.
 
 ## 기본 정보
 
 - 이름: OFFCLOCK (오프클락)
-- 성격: 1인 프로젝트 (무료 웹 도구 · 소상공인 대행 · 디지털 상품)
+- 성격: 1인 프로젝트 (무료 웹 도구 · 소상공인 대행 · 블로그)
 - 기준일: 2026-12-17 (2026~2027년 4대보험 요율·최저임금, 2027 예산·현금영수증 시행령 반영)
-- 언어: 한국어 (일부 상품·블로그 글은 영문)
+- 언어: 한국어
 - 문의: moneycho84@gmail.com
 - 허브: https://offclock-lab.github.io/
 
@@ -59,20 +59,9 @@ https://offclock-lab.blogspot.com/
 
 계산기가 쓰는 요율과 법령 근거, 실무 절차를 글로 풀어 둡니다. 글마다 계산기·상품으로 이어지는 링크가 있습니다.
 
-- The 7 AI prompts I use every single workday (and what each one saves) — https://offclock-lab.blogspot.com/2026/12/the-7-ai-prompts-i-use-every-single.html
-- What a $19 side-hustle product really pays (Gumroad fees, taxes, effective hourly) — https://offclock-lab.blogspot.com/2026/12/what-19-side-hustle-product-really-pays.html
 - AEO/GEO 실측: JSON-LD·llms.txt·네이버/구글 색인 전후 비교 — https://offclock-lab.blogspot.com/2026/12/aeogeo-json-ldllmstxt-schema.html
 - 2027년 최저임금 10,700원·국민연금 10% 확정 — 사장님·알바 급여 실수령액 변화 정리 — https://offclock-lab.blogspot.com/2026/12/2027-10700-10.html
 - 2027년 1월 AI기본법 계도기간 1년 끝나기 전에 사업자가 챙겨야 할 고지·표시 체크리스트 — https://offclock-lab.blogspot.com/2026/12/2027-1-ai-1.html
-
-## 4. 스토어 — OFFCLOCK Gumroad
-
-https://moneycho.gumroad.com/
-
-- Side Hustle Profit & Tax Tracker (Excel, 10시트) — https://moneycho.gumroad.com/l/side-hustle-tax-tracker
-  부업 매출·비용·플랫폼 수수료·세금 적립액을 넣으면 순이익·마진·세금 적립금·실효시급이 바로 계산되는 엑셀 워크북. START HERE, Settings, Dashboard, Income, Expenses, Products, Invoices, Monthly, Channels, Tax reserve 시트.
-- The Office AI Prompt Pack (60 prompts, EN + KO) — https://moneycho.gumroad.com/l/office-ai-prompt-pack
-  직장 업무(보고·요약·메일·기획·리서치)에 바로 쓰는 프롬프트 60개와 사용 워크플로. 영문·국문 4쪽 미리보기 제공.
 
 ## 운영 원칙
 
